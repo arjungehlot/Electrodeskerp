@@ -1,0 +1,84 @@
+{
+ "anchorDate": "2026-12-26",
+ "business": {
+  "name": "ElectroDesk Digital Store",
+  "logo": "",
+  "address": "Shop 14, Galaxy Arcade, S.V. Road, Andheri West, Mumbai 400058",
+  "phone": "022-40012345",
+  "email": "hello@electrodesk-demo.in",
+  "gstin": "27AAECE1234F1Z5",
+  "state": "Maharashtra"
+ },
+ "tax": {
+  "rates": [
+   0,
+   5,
+   12,
+   18,
+   28
+  ],
+  "defaultRate": 18,
+  "inclusive": true,
+  "hsnCodes": [
+   "8471",
+   "8517",
+   "8473",
+   "8518",
+   "8528",
+   "8504",
+   "8523"
+  ]
+ },
+ "invoice": {
+  "prefix": "ED",
+  "format": "{PREFIX}/{FY}/{SEQ}",
+  "terms": "1. Goods once sold can be returned within 7 days with original invoice.\n2. Warranty as per manufacturer / store warranty terms.\n3. Physical and liquid damage is not covered.\n4. Subject to Mumbai jurisdiction.",
+  "signature": "Authorised Signatory",
+  "footer": "Thank you for shopping with us!",
+  "paper": "A4"
+ },
+ "inventory": {
+  "lowStock": 3,
+  "brands": [
+   "ASUS",
+   "Acer",
+   "Ant Esports",
+   "Apple",
+   "Crucial",
+   "Dell",
+   "HP",
+   "Kingston",
+   "LG",
+   "Lenovo",
+   "Logitech",
+   "OPPO",
+   "OnePlus",
+   "Realme",
+   "Samsung",
+   "SanDisk",
+   "Seagate",
+   "TP-Link",
+   "Vivo",
+   "Xiaomi",
+   "boAt"
+  ],
+  "warranty": {
+   "Brand New": 12,
+   "Refurbished": 6,
+   "Second-Hand": 3,
+   "Open Box": 9
+  }
+ },
+ "technicians": [
+  "Sameer",
+  "Ravi",
+  "Deepak"
+ ],
+ "couriers": [
+  "Delhivery",
+  "Blue Dart",
+  "DTDC",
+  "India Post",
+  "Own Delivery"
+ ]
+}

@@ -1,0 +1,51 @@
+[
+ {
+  "id": "cat-lap",
+  "name": "Laptops",
+  "hsn": "8471",
+  "gstRate": 18,
+  "tracked": true
+ },
+ {
+  "id": "cat-mob",
+  "name": "Mobile Phones",
+  "hsn": "8517",
+  "gstRate": 18,
+  "tracked": true
+ },
+ {
+  "id": "cat-des",
+  "name": "Desktop Computers",
+  "hsn": "8471",
+  "gstRate": 18,
+  "tracked": true
+ },
+ {
+  "id": "cat-tab",
+  "name": "Tablets",
+  "hsn": "8471",
+  "gstRate": 18,
+  "tracked": true
+ },
+ {
+  "id": "cat-acc",
+  "name": "Accessories",
+  "hsn": "8518",
+  "gstRate": 18,
+  "tracked": false
+ },
+ {
+  "id": "cat-com",
+  "name": "Computer Components",
+  "hsn": "8473",
+  "gstRate": 18,
+  "tracked": false
+ },
+ {
+  "id": "cat-oth",
+  "name": "Other Electronics",
+  "hsn": "8528",
+  "gstRate": 28,
+  "tracked": false
+ }
+]

@@ -1,0 +1,1905 @@
+{
+ "invoices": [
+  {
+   "id": "sal-1",
+   "no": "ED/26-27/0001",
+   "date": "2026-07-04T11:29",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800027022"
+     ]
+    },
+    {
+     "productId": "prd-8",
+     "name": "Apple iPhone 13 128GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 34999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 27500,
+     "serials": [
+      "354915800027394"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 54659.32,
+   "cgst": 4919.34,
+   "sgst": 4919.34,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 64498,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-2",
+   "no": "ED/26-27/0002",
+   "date": "2026-07-17T18:33",
+   "customerId": "cus-4",
+   "items": [
+    {
+     "productId": "prd-19",
+     "name": "Apple iPad 10th Gen 64GB",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 33900,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "AP034WEGX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 28305.08,
+   "cgst": 2547.46,
+   "sgst": 2547.46,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 33400,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-3",
+   "no": "ED/26-27/0003",
+   "date": "2026-07-29T10:06",
+   "customerId": "cus-7",
+   "items": [
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS0351VUX"
+     ]
+    },
+    {
+     "productId": "prd-25",
+     "name": "Samsung 25W Fast Charger",
+     "hsn": "8518",
+     "qty": 3,
+     "price": 1199,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 780,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 64056.78,
+   "cgst": 5765.11,
+   "sgst": 5765.11,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 75587,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-4",
+   "no": "ED/26-27/0004",
+   "date": "2026-08-10T13:14",
+   "customerId": "cus-10",
+   "items": [
+    {
+     "productId": "prd-18",
+     "name": "Dell OptiPlex 7010",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 48500,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 41000,
+     "serials": [
+      "DE036VSJX"
+     ]
+    },
+    {
+     "productId": "prd-28",
+     "name": "Kingston NV2 500GB NVMe SSD",
+     "hsn": "8473",
+     "qty": 3,
+     "price": 3499,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 2700,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Haryana",
+   "taxable": 49573.73,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 8923.27,
+   "roundOff": 0,
+   "total": 58497,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-5",
+   "no": "ED/26-27/0005",
+   "date": "2026-08-22T15:21",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS037VXJX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 61008.47,
+   "cgst": 5490.77,
+   "sgst": 5490.76,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 71990,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-6",
+   "no": "ED/26-27/0006",
+   "date": "2026-09-02T12:59",
+   "customerId": "cus-4",
+   "items": [
+    {
+     "productId": "prd-15",
+     "name": "Realme 12 Pro 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 24999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 20500,
+     "serials": [
+      "354915800027766"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 21185.59,
+   "cgst": 1906.71,
+   "sgst": 1906.7,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 24999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-7",
+   "no": "ED/26-27/0007",
+   "date": "2026-09-13T14:33",
+   "customerId": "cus-3",
+   "items": [
+    {
+     "productId": "prd-31",
+     "name": "LG 24\" IPS Monitor",
+     "hsn": "8528",
+     "qty": 1,
+     "price": 9499,
+     "discount": 0,
+     "gstRate": 28,
+     "cost": 7200,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 7421.09,
+   "cgst": 1038.96,
+   "sgst": 1038.95,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 9499,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-8",
+   "no": "ED/26-27/0008",
+   "date": "2026-09-22T16:21",
+   "customerId": "cus-7",
+   "items": [
+    {
+     "productId": "prd-4",
+     "name": "Lenovo ThinkPad T480",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 23999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 16500,
+     "serials": [
+      "LE0385Z9X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 20338.14,
+   "cgst": 1830.43,
+   "sgst": 1830.43,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 23999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-9",
+   "no": "ED/26-27/0009",
+   "date": "2026-09-29T15:25",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-11",
+     "name": "OnePlus 12R 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 39999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 33500,
+     "serials": [
+      "354915800028137"
+     ]
+    },
+    {
+     "productId": "prd-24",
+     "name": "Apple 20W USB-C Adapter",
+     "hsn": "8518",
+     "qty": 1,
+     "price": 1699,
+     "discount": 50,
+     "gstRate": 18,
+     "cost": 1350,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 34871.19,
+   "cgst": 3138.4,
+   "sgst": 3138.41,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 41148,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-10",
+   "no": "ED/26-27/0010",
+   "date": "2026-10-07T10:45",
+   "customerId": "cus-12",
+   "items": [
+    {
+     "productId": "prd-31",
+     "name": "LG 24\" IPS Monitor",
+     "hsn": "8528",
+     "qty": 3,
+     "price": 9499,
+     "discount": 0,
+     "gstRate": 28,
+     "cost": 7200,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 22263.28,
+   "cgst": 3116.86,
+   "sgst": 3116.86,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 28497,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-11",
+   "no": "ED/26-27/0011",
+   "date": "2026-10-15T10:00",
+   "customerId": "cus-3",
+   "items": [
+    {
+     "productId": "prd-2",
+     "name": "Dell Inspiron 15 3530",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 54990,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 46500,
+     "serials": [
+      "DE0392W1X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 46177.97,
+   "cgst": 4156.01,
+   "sgst": 4156.02,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 54490,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-12",
+   "no": "ED/26-27/0012",
+   "date": "2026-10-21T16:46",
+   "customerId": "cus-6",
+   "items": [
+    {
+     "productId": "prd-3",
+     "name": "HP Pavilion 14",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 57500,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 48000,
+     "serials": [
+      "HP040OAOX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Gujarat",
+   "taxable": 48305.08,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 8694.92,
+   "roundOff": 0,
+   "total": 57000,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-13",
+   "no": "ED/26-27/0013",
+   "date": "2026-10-26T11:55",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS041Z2RX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 61008.47,
+   "cgst": 5490.77,
+   "sgst": 5490.76,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 71990,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-14",
+   "no": "ED/26-27/0014",
+   "date": "2026-11-01T13:18",
+   "customerId": "cus-2",
+   "items": [
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800028509"
+     ]
+    },
+    {
+     "productId": "prd-18",
+     "name": "Dell OptiPlex 7010",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 48500,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 41000,
+     "serials": [
+      "DE042ZRZX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 66100.84,
+   "cgst": 5949.08,
+   "sgst": 5949.08,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 77999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-15",
+   "no": "ED/26-27/0015",
+   "date": "2026-11-06T18:48",
+   "customerId": "cus-11",
+   "items": [
+    {
+     "productId": "prd-2",
+     "name": "Dell Inspiron 15 3530",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 54990,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 46500,
+     "serials": [
+      "DE043X9LX"
+     ]
+    },
+    {
+     "productId": "prd-25",
+     "name": "Samsung 25W Fast Charger",
+     "hsn": "8518",
+     "qty": 3,
+     "price": 1199,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 780,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 49226.28,
+   "cgst": 4430.36,
+   "sgst": 4430.36,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 58087,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-16",
+   "no": "ED/26-27/0016",
+   "date": "2026-11-11T15:43",
+   "customerId": "cus-7",
+   "items": [
+    {
+     "productId": "prd-9",
+     "name": "Samsung Galaxy S24 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 62999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 54000,
+     "serials": [
+      "354915800028871"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 53388.98,
+   "cgst": 4805.01,
+   "sgst": 4805.01,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 62999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-17",
+   "no": "ED/26-27/0017",
+   "date": "2026-11-16T13:29",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-18",
+     "name": "Dell OptiPlex 7010",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 48500,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 41000,
+     "serials": [
+      "DE044ZKRX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 41101.69,
+   "cgst": 3699.15,
+   "sgst": 3699.16,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 48500,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-18",
+   "no": "ED/26-27/0018",
+   "date": "2026-11-19T16:57",
+   "customerId": "cus-9",
+   "items": [
+    {
+     "productId": "prd-2",
+     "name": "Dell Inspiron 15 3530",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 54990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 46500,
+     "serials": [
+      "DE045VRWX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 46601.69,
+   "cgst": 4194.15,
+   "sgst": 4194.16,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 54990,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-19",
+   "no": "ED/26-27/0019",
+   "date": "2026-11-22T15:52",
+   "customerId": "cus-11",
+   "items": [
+    {
+     "productId": "prd-16",
+     "name": "Apple iPhone 12 64GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 23500,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 17000,
+     "serials": [
+      "354915800029242"
+     ]
+    },
+    {
+     "productId": "prd-23",
+     "name": "boAt Rockerz 450 Headphones",
+     "hsn": "8518",
+     "qty": 2,
+     "price": 1499,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 980,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 22032.21,
+   "cgst": 1982.9,
+   "sgst": 1982.89,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 25998,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-20",
+   "no": "ED/26-27/0020",
+   "date": "2026-11-25T13:40",
+   "customerId": "cus-11",
+   "items": [
+    {
+     "productId": "prd-8",
+     "name": "Apple iPhone 13 128GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 34999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 27500,
+     "serials": [
+      "354915800029614"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 29236.44,
+   "cgst": 2631.28,
+   "sgst": 2631.28,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 34499,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-21",
+   "no": "ED/26-27/0021",
+   "date": "2026-11-28T11:56",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-19",
+     "name": "Apple iPad 10th Gen 64GB",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 33900,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "AP0464QTX"
+     ]
+    },
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800029986"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 53304.23,
+   "cgst": 4797.38,
+   "sgst": 4797.39,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 62899,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-22",
+   "no": "ED/26-27/0022",
+   "date": "2026-11-30T14:35",
+   "customerId": "cus-12",
+   "items": [
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800030356"
+     ]
+    },
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS047PQEX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 86007.62,
+   "cgst": 7740.69,
+   "sgst": 7740.69,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 101489,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-23",
+   "no": "ED/26-27/0023",
+   "date": "2026-12-02T15:13",
+   "customerId": "cus-2",
+   "items": [
+    {
+     "productId": "prd-12",
+     "name": "Xiaomi Redmi Note 13 Pro",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 23999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 19500,
+     "serials": [
+      "354915800030729"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 19914.41,
+   "cgst": 1792.3,
+   "sgst": 1792.29,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 23499,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-24",
+   "no": "ED/26-27/0024",
+   "date": "2026-12-04T15:48",
+   "customerId": "cus-10",
+   "items": [
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800031099"
+     ]
+    },
+    {
+     "productId": "prd-2",
+     "name": "Dell Inspiron 15 3530",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 54990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 46500,
+     "serials": [
+      "DE048EN4X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Haryana",
+   "taxable": 72024.57,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 12964.43,
+   "roundOff": 0,
+   "total": 84989,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-49",
+   "no": "ED/26-27/0025",
+   "date": "2026-12-06T13:00",
+   "customerId": "cus-4",
+   "items": [
+    {
+     "productId": "prd-26",
+     "name": "SanDisk Ultra 128GB Pendrive",
+     "hsn": "8518",
+     "qty": 10,
+     "price": 899,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 620,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 7618.64,
+   "cgst": 685.68,
+   "sgst": 685.68,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 8990,
+   "status": "Completed",
+   "orderId": "ord-11",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-25",
+   "no": "ED/26-27/0026",
+   "date": "2026-12-06T18:51",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-17",
+     "name": "HP ProDesk 400 G6 SFF",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 19999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 14500,
+     "serials": [
+      "HP049V6PX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 16948.31,
+   "cgst": 1525.34,
+   "sgst": 1525.35,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 19999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-26",
+   "no": "ED/26-27/0027",
+   "date": "2026-12-08T17:57",
+   "customerId": "cus-12",
+   "items": [
+    {
+     "productId": "prd-3",
+     "name": "HP Pavilion 14",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 57500,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 48000,
+     "serials": [
+      "HP050YDEX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 48728.81,
+   "cgst": 4385.6,
+   "sgst": 4385.59,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 57500,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-27",
+   "no": "ED/26-27/0028",
+   "date": "2026-12-10T10:02",
+   "customerId": "cus-4",
+   "items": [
+    {
+     "productId": "prd-10",
+     "name": "Samsung Galaxy A55 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 34999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "354915800031461"
+     ]
+    },
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS051HBAX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 90668.64,
+   "cgst": 8160.18,
+   "sgst": 8160.18,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 106989,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-28",
+   "no": "ED/26-27/0029",
+   "date": "2026-12-12T18:46",
+   "customerId": "cus-8",
+   "items": [
+    {
+     "productId": "prd-17",
+     "name": "HP ProDesk 400 G6 SFF",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 19999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 14500,
+     "serials": [
+      "HP052IDZX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Karnataka",
+   "taxable": 16948.31,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 3050.69,
+   "roundOff": 0,
+   "total": 19999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-29",
+   "no": "ED/26-27/0030",
+   "date": "2026-12-13T13:32",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-17",
+     "name": "HP ProDesk 400 G6 SFF",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 19999,
+     "discount": 50,
+     "gstRate": 18,
+     "cost": 14500,
+     "serials": [
+      "HP0532CSX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 16905.93,
+   "cgst": 1521.54,
+   "sgst": 1521.53,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 19949,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-48",
+   "no": "ED/26-27/0031",
+   "date": "2026-12-14T13:00",
+   "customerId": "cus-11",
+   "items": [
+    {
+     "productId": "prd-22",
+     "name": "Dell KM3322W Keyboard Combo",
+     "hsn": "8518",
+     "qty": 4,
+     "price": 1599,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 1150,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 5420.34,
+   "cgst": 487.83,
+   "sgst": 487.83,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 6396,
+   "status": "Completed",
+   "orderId": "ord-10",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-30",
+   "no": "ED/26-27/0032",
+   "date": "2026-12-15T11:38",
+   "customerId": "cus-5",
+   "items": [
+    {
+     "productId": "prd-2",
+     "name": "Dell Inspiron 15 3530",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 54990,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 46500,
+     "serials": [
+      "DE054CR2X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 46177.97,
+   "cgst": 4156.01,
+   "sgst": 4156.02,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 54490,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-31",
+   "no": "ED/26-27/0033",
+   "date": "2026-12-16T15:25",
+   "customerId": "cus-4",
+   "items": [
+    {
+     "productId": "prd-17",
+     "name": "HP ProDesk 400 G6 SFF",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 19999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 14500,
+     "serials": [
+      "HP0551LLX"
+     ]
+    },
+    {
+     "productId": "prd-13",
+     "name": "Vivo V30 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 29999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 24000,
+     "serials": [
+      "354915800031834"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 42371.19,
+   "cgst": 3813.4,
+   "sgst": 3813.41,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 49998,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-32",
+   "no": "ED/26-27/0034",
+   "date": "2026-12-17T12:52",
+   "customerId": "cus-5",
+   "items": [
+    {
+     "productId": "prd-25",
+     "name": "Samsung 25W Fast Charger",
+     "hsn": "8518",
+     "qty": 1,
+     "price": 1199,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 780,
+     "serials": []
+    },
+    {
+     "productId": "prd-27",
+     "name": "Crucial 8GB DDR4 3200 RAM",
+     "hsn": "8473",
+     "qty": 1,
+     "price": 1899,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 1350,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 2625.42,
+   "cgst": 236.29,
+   "sgst": 236.29,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 3098,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-33",
+   "no": "ED/26-27/0035",
+   "date": "2026-12-18T16:58",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-18",
+     "name": "Dell OptiPlex 7010",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 48500,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 41000,
+     "serials": [
+      "DE056T9RX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 41101.69,
+   "cgst": 3699.15,
+   "sgst": 3699.16,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 48500,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-34",
+   "no": "ED/26-27/0036",
+   "date": "2026-12-19T10:13",
+   "customerId": "cus-11",
+   "items": [
+    {
+     "productId": "prd-7",
+     "name": "Apple iPhone 15 128GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 64900,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 58500,
+     "serials": [
+      "354915800032204"
+     ]
+    },
+    {
+     "productId": "prd-6",
+     "name": "Acer Aspire 5",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 25500,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 18000,
+     "serials": [
+      "AC057NPGX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 76610.17,
+   "cgst": 6894.92,
+   "sgst": 6894.91,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 90400,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-47",
+   "no": "ED/26-27/0037",
+   "date": "2026-12-20T13:00",
+   "customerId": "cus-9",
+   "items": [
+    {
+     "productId": "prd-23",
+     "name": "boAt Rockerz 450 Headphones",
+     "hsn": "8518",
+     "qty": 3,
+     "price": 1499,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 980,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 3811.02,
+   "cgst": 342.99,
+   "sgst": 342.99,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 4497,
+   "status": "Completed",
+   "orderId": "ord-9",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-35",
+   "no": "ED/26-27/0038",
+   "date": "2026-12-20T13:32",
+   "customerId": "cus-7",
+   "items": [
+    {
+     "productId": "prd-17",
+     "name": "HP ProDesk 400 G6 SFF",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 19999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 14500,
+     "serials": [
+      "HP058UQ2X"
+     ]
+    },
+    {
+     "productId": "prd-7",
+     "name": "Apple iPhone 15 128GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 64900,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 58500,
+     "serials": [
+      "354915800032576"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 71948.31,
+   "cgst": 6475.34,
+   "sgst": 6475.35,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 84899,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-46",
+   "no": "ED/26-27/0039",
+   "date": "2026-12-21T13:00",
+   "customerId": "cus-6",
+   "items": [
+    {
+     "productId": "prd-28",
+     "name": "Kingston NV2 500GB NVMe SSD",
+     "hsn": "8473",
+     "qty": 2,
+     "price": 3499,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 2700,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Gujarat",
+   "taxable": 5930.51,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 1067.49,
+   "roundOff": 0,
+   "total": 6998,
+   "status": "Completed",
+   "orderId": "ord-8",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-36",
+   "no": "ED/26-27/0040",
+   "date": "2026-12-21T16:17",
+   "customerId": "cus-9",
+   "items": [
+    {
+     "productId": "prd-10",
+     "name": "Samsung Galaxy A55 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 34999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "354915800032949"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 29236.44,
+   "cgst": 2631.28,
+   "sgst": 2631.28,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 34499,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-37",
+   "no": "ED/26-27/0041",
+   "date": "2026-12-22T15:34",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-19",
+     "name": "Apple iPad 10th Gen 64GB",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 33900,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "AP059BDWX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 28728.81,
+   "cgst": 2585.59,
+   "sgst": 2585.6,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 33900,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-39",
+   "no": "ED/26-27/0042",
+   "date": "2026-12-23T17:16",
+   "customerId": "cus-3",
+   "items": [
+    {
+     "productId": "prd-3",
+     "name": "HP Pavilion 14",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 57500,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 48000,
+     "serials": [
+      "HP0611WTX"
+     ]
+    },
+    {
+     "productId": "prd-21",
+     "name": "Logitech M235 Wireless Mouse",
+     "hsn": "8518",
+     "qty": 2,
+     "price": 749,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 520,
+     "serials": []
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 49574.57,
+   "cgst": 4461.71,
+   "sgst": 4461.72,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 58498,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-38",
+   "no": "ED/26-27/0043",
+   "date": "2026-12-23T17:38",
+   "customerId": "cus-8",
+   "items": [
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS060C06X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Karnataka",
+   "taxable": 60584.75,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 10905.25,
+   "roundOff": 0,
+   "total": 71490,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-40",
+   "no": "ED/26-27/0044",
+   "date": "2026-12-24T14:52",
+   "customerId": "cus-10",
+   "items": [
+    {
+     "productId": "prd-9",
+     "name": "Samsung Galaxy S24 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 62999,
+     "discount": 500,
+     "gstRate": 18,
+     "cost": 54000,
+     "serials": [
+      "354915800033319"
+     ]
+    },
+    {
+     "productId": "prd-20",
+     "name": "Samsung Galaxy Tab S9 FE",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 35999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 30000,
+     "serials": [
+      "SA062R54X"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Haryana",
+   "taxable": 83472.88,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 15025.12,
+   "roundOff": 0,
+   "total": 98498,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-42",
+   "no": "ED/26-27/0045",
+   "date": "2026-12-25T15:57",
+   "customerId": "cus-9",
+   "items": [
+    {
+     "productId": "prd-30",
+     "name": "Ant Esports 500W SMPS",
+     "hsn": "8473",
+     "qty": 3,
+     "price": 2099,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 1450,
+     "serials": []
+    },
+    {
+     "productId": "prd-8",
+     "name": "Apple iPhone 13 128GB",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 34999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 27500,
+     "serials": [
+      "354915800034051"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 34996.61,
+   "cgst": 3149.7,
+   "sgst": 3149.69,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 41296,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-41",
+   "no": "ED/26-27/0046",
+   "date": "2026-12-25T18:02",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-15",
+     "name": "Realme 12 Pro 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 24999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 20500,
+     "serials": [
+      "354915800033681"
+     ]
+    },
+    {
+     "productId": "prd-19",
+     "name": "Apple iPad 10th Gen 64GB",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 33900,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 29500,
+     "serials": [
+      "AP063AGLX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 49914.4,
+   "cgst": 4492.3,
+   "sgst": 4492.3,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 58899,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-44",
+   "no": "ED/26-27/0047",
+   "date": "2026-12-26T10:51",
+   "customerId": "cus-6",
+   "items": [
+    {
+     "productId": "prd-5",
+     "name": "ASUS TUF Gaming A15",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 71990,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 61000,
+     "serials": [
+      "AS065KFFX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": true,
+   "placeOfSupply": "Gujarat",
+   "taxable": 61008.47,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 10981.53,
+   "roundOff": 0,
+   "total": 71990,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-45",
+   "no": "ED/26-27/0048",
+   "date": "2026-12-26T15:37",
+   "customerId": "cus-1",
+   "items": [
+    {
+     "productId": "prd-15",
+     "name": "Realme 12 Pro 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 24999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 20500,
+     "serials": [
+      "354915800034796"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 21185.59,
+   "cgst": 1906.71,
+   "sgst": 1906.7,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 24999,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  },
+  {
+   "id": "sal-43",
+   "no": "ED/26-27/0049",
+   "date": "2026-12-26T16:58",
+   "customerId": "cus-2",
+   "items": [
+    {
+     "productId": "prd-15",
+     "name": "Realme 12 Pro 5G",
+     "hsn": "8517",
+     "qty": 1,
+     "price": 24999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 20500,
+     "serials": [
+      "354915800034424"
+     ]
+    },
+    {
+     "productId": "prd-20",
+     "name": "Samsung Galaxy Tab S9 FE",
+     "hsn": "8471",
+     "qty": 1,
+     "price": 35999,
+     "discount": 0,
+     "gstRate": 18,
+     "cost": 30000,
+     "serials": [
+      "SA064OJJX"
+     ]
+    }
+   ],
+   "billDiscount": 0,
+   "inclusive": true,
+   "interState": false,
+   "placeOfSupply": "Maharashtra",
+   "taxable": 51693.22,
+   "cgst": 4652.39,
+   "sgst": 4652.39,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 60998,
+   "status": "Completed",
+   "notes": "",
+   "demo": true
+  }
+ ],
+ "returns": []
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "pur-1",
+  "no": "PO-0001",
+  "date": "2026-07-19",
+  "supplierId": "sup-1",
+  "supplierInvoice": "INV-4100",
+  "status": "Completed",
+  "items": [
+   {
+    "productId": "prd-1",
+    "name": "Apple MacBook Air M3 13\"",
+    "qty": 2,
+    "received": 2,
+    "rate": 75000,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-7",
+    "name": "Apple iPhone 15 128GB",
+    "qty": 3,
+    "received": 3,
+    "rate": 49576,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 850,
+  "other": 0,
+  "discount": 0,
+  "taxable": 298728,
+  "gst": 53771.04,
+  "total": 353349,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-2",
+  "no": "PO-0002",
+  "date": "2026-08-13",
+  "supplierId": "sup-2",
+  "supplierInvoice": "INV-4117",
+  "status": "Completed",
+  "items": [
+   {
+    "productId": "prd-2",
+    "name": "Dell Inspiron 15 3530",
+    "qty": 3,
+    "received": 3,
+    "rate": 39407,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-5",
+    "name": "ASUS TUF Gaming A15",
+    "qty": 2,
+    "received": 2,
+    "rate": 51695,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 300,
+  "discount": 0,
+  "taxable": 221611,
+  "gst": 39889.98,
+  "total": 261801,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-3",
+  "no": "PO-0003",
+  "date": "2026-09-07",
+  "supplierId": "sup-7",
+  "supplierInvoice": "INV-4134",
+  "status": "Completed",
+  "items": [
+   {
+    "productId": "prd-21",
+    "name": "Logitech M235 Wireless Mouse",
+    "qty": 30,
+    "received": 30,
+    "rate": 441,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-22",
+    "name": "Dell KM3322W Keyboard Combo",
+    "qty": 15,
+    "received": 15,
+    "rate": 975,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-23",
+    "name": "boAt Rockerz 450 Headphones",
+    "qty": 20,
+    "received": 20,
+    "rate": 831,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 44475,
+  "gst": 8005.5,
+  "total": 52481,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-4",
+  "no": "PO-0004",
+  "date": "2026-09-25",
+  "supplierId": "sup-4",
+  "supplierInvoice": "INV-4151",
+  "status": "Completed",
+  "items": [
+   {
+    "productId": "prd-27",
+    "name": "Crucial 8GB DDR4 3200 RAM",
+    "qty": 20,
+    "received": 20,
+    "rate": 1144,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-28",
+    "name": "Kingston NV2 500GB NVMe SSD",
+    "qty": 12,
+    "received": 12,
+    "rate": 2288,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-26",
+    "name": "SanDisk Ultra 128GB Pendrive",
+    "qty": 40,
+    "received": 40,
+    "rate": 525,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 850,
+  "other": 0,
+  "discount": 0,
+  "taxable": 71336,
+  "gst": 12840.48,
+  "total": 85026,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-5",
+  "no": "PO-0005",
+  "date": "2026-10-17",
+  "supplierId": "sup-6",
+  "supplierInvoice": "INV-4168",
+  "status": "Received",
+  "items": [
+   {
+    "productId": "prd-9",
+    "name": "Samsung Galaxy S24 5G",
+    "qty": 3,
+    "received": 3,
+    "rate": 45763,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-10",
+    "name": "Samsung Galaxy A55 5G",
+    "qty": 4,
+    "received": 4,
+    "rate": 25000,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 237289,
+  "gst": 42712.02,
+  "total": 280001,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-6",
+  "no": "PO-0006",
+  "date": "2026-11-08",
+  "supplierId": "sup-3",
+  "supplierInvoice": "INV-4185",
+  "status": "Received",
+  "items": [
+   {
+    "productId": "prd-11",
+    "name": "OnePlus 12R 5G",
+    "qty": 4,
+    "received": 4,
+    "rate": 28390,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-12",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "qty": 6,
+    "received": 6,
+    "rate": 16525,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-33",
+    "name": "TP-Link Archer C6 Router",
+    "qty": 6,
+    "received": 6,
+    "rate": 1250,
+    "discount": 0,
+    "gstRate": 28
+   }
+  ],
+  "transport": 0,
+  "other": 300,
+  "discount": 0,
+  "taxable": 220210,
+  "gst": 40387.8,
+  "total": 260898,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-7",
+  "no": "PO-0007",
+  "date": "2026-11-26",
+  "supplierId": "sup-5",
+  "supplierInvoice": "INV-4202",
+  "status": "Received",
+  "items": [
+   {
+    "productId": "prd-4",
+    "name": "Lenovo ThinkPad T480",
+    "qty": 4,
+    "received": 4,
+    "rate": 13983,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-8",
+    "name": "Apple iPhone 13 128GB",
+    "qty": 3,
+    "received": 3,
+    "rate": 23305,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 850,
+  "other": 0,
+  "discount": 0,
+  "taxable": 125847,
+  "gst": 22652.46,
+  "total": 149349,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-8",
+  "no": "PO-0008",
+  "date": "2026-12-08",
+  "supplierId": "sup-1",
+  "supplierInvoice": "INV-4219",
+  "status": "Received",
+  "items": [
+   {
+    "productId": "prd-7",
+    "name": "Apple iPhone 15 128GB",
+    "qty": 4,
+    "received": 4,
+    "rate": 49576,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-24",
+    "name": "Apple 20W USB-C Adapter",
+    "qty": 20,
+    "received": 20,
+    "rate": 1144,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 221184,
+  "gst": 39813.12,
+  "total": 260997,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-9",
+  "no": "PO-0009",
+  "date": "2026-12-17",
+  "supplierId": "sup-2",
+  "supplierInvoice": "INV-4236",
+  "status": "Partially Received",
+  "items": [
+   {
+    "productId": "prd-31",
+    "name": "LG 24\" IPS Monitor",
+    "qty": 6,
+    "received": 3,
+    "rate": 5625,
+    "discount": 0,
+    "gstRate": 28
+   },
+   {
+    "productId": "prd-32",
+    "name": "HP Laser 1008w Printer",
+    "qty": 2,
+    "received": 1,
+    "rate": 10000,
+    "discount": 0,
+    "gstRate": 28
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 53750,
+  "gst": 15050,
+  "total": 68800,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-10",
+  "no": "PO-0010",
+  "date": "2026-12-22",
+  "supplierId": "sup-4",
+  "supplierInvoice": "",
+  "status": "Ordered",
+  "items": [
+   {
+    "productId": "prd-29",
+    "name": "Seagate 1TB Barracuda HDD",
+    "qty": 10,
+    "received": 0,
+    "rate": 2627,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-30",
+    "name": "Ant Esports 500W SMPS",
+    "qty": 8,
+    "received": 0,
+    "rate": 1229,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 850,
+  "other": 300,
+  "discount": 0,
+  "taxable": 36102,
+  "gst": 6498.36,
+  "total": 43750,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-11",
+  "no": "PO-0011",
+  "date": "2026-12-24",
+  "supplierId": "sup-6",
+  "supplierInvoice": "",
+  "status": "Draft",
+  "items": [
+   {
+    "productId": "prd-15",
+    "name": "Realme 12 Pro 5G",
+    "qty": 5,
+    "received": 0,
+    "rate": 17373,
+    "discount": 0,
+    "gstRate": 18
+   },
+   {
+    "productId": "prd-14",
+    "name": "OPPO Reno 11 5G",
+    "qty": 3,
+    "received": 0,
+    "rate": 19915,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 146610,
+  "gst": 26389.8,
+  "total": 173000,
+  "notes": "",
+  "demo": true
+ },
+ {
+  "id": "pur-12",
+  "no": "PO-0012",
+  "date": "2026-12-25",
+  "supplierId": "sup-7",
+  "supplierInvoice": "",
+  "status": "Ordered",
+  "items": [
+   {
+    "productId": "prd-25",
+    "name": "Samsung 25W Fast Charger",
+    "qty": 25,
+    "received": 0,
+    "rate": 661,
+    "discount": 0,
+    "gstRate": 18
+   }
+  ],
+  "transport": 0,
+  "other": 0,
+  "discount": 0,
+  "taxable": 16525,
+  "gst": 2974.5,
+  "total": 19500,
+  "notes": "",
+  "demo": true
+ }
+]

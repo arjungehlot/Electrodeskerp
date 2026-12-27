@@ -1,0 +1,353 @@
+[
+ {
+  "id": "exp-1",
+  "date": "2026-12-02",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-2",
+  "date": "2026-12-03",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-3",
+  "date": "2026-12-08",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-4",
+  "date": "2026-12-11",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-5",
+  "date": "2026-12-17",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-6",
+  "date": "2026-12-23",
+  "category": "Maintenance",
+  "description": "AC servicing",
+  "amount": 1800,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-7",
+  "date": "2026-11-02",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-8",
+  "date": "2026-11-03",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-9",
+  "date": "2026-11-08",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-10",
+  "date": "2026-11-11",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-11",
+  "date": "2026-11-17",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-12",
+  "date": "2026-11-20",
+  "category": "Transport",
+  "description": "Delivery fuel",
+  "amount": 2400,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-13",
+  "date": "2026-11-25",
+  "category": "Miscellaneous",
+  "description": "Tea, stationery",
+  "amount": 1250,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-14",
+  "date": "2026-10-03",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-15",
+  "date": "2026-10-04",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-16",
+  "date": "2026-10-09",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-17",
+  "date": "2026-10-12",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-18",
+  "date": "2026-10-18",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-19",
+  "date": "2026-10-24",
+  "category": "Maintenance",
+  "description": "AC servicing",
+  "amount": 1800,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-20",
+  "date": "2026-09-03",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-21",
+  "date": "2026-09-04",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-22",
+  "date": "2026-09-09",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-23",
+  "date": "2026-09-12",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-24",
+  "date": "2026-09-18",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-25",
+  "date": "2026-09-21",
+  "category": "Transport",
+  "description": "Delivery fuel",
+  "amount": 2400,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-26",
+  "date": "2026-09-26",
+  "category": "Miscellaneous",
+  "description": "Tea, stationery",
+  "amount": 1250,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-27",
+  "date": "2026-08-04",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-28",
+  "date": "2026-08-05",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-29",
+  "date": "2026-08-10",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-30",
+  "date": "2026-08-13",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-31",
+  "date": "2026-08-19",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-32",
+  "date": "2026-08-25",
+  "category": "Maintenance",
+  "description": "AC servicing",
+  "amount": 1800,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-33",
+  "date": "2026-07-05",
+  "category": "Rent",
+  "description": "Shop rent",
+  "amount": 45000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-34",
+  "date": "2026-07-06",
+  "category": "Salaries",
+  "description": "Staff salaries",
+  "amount": 62000,
+  "method": "Bank Transfer",
+  "demo": true
+ },
+ {
+  "id": "exp-35",
+  "date": "2026-07-11",
+  "category": "Electricity",
+  "description": "MSEB bill",
+  "amount": 7800,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-36",
+  "date": "2026-07-14",
+  "category": "Internet & Phone",
+  "description": "Broadband and mobile",
+  "amount": 1899,
+  "method": "UPI",
+  "demo": true
+ },
+ {
+  "id": "exp-37",
+  "date": "2026-07-20",
+  "category": "Marketing",
+  "description": "Local ads and banners",
+  "amount": 6500,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-38",
+  "date": "2026-07-23",
+  "category": "Transport",
+  "description": "Delivery fuel",
+  "amount": 2400,
+  "method": "Cash",
+  "demo": true
+ },
+ {
+  "id": "exp-39",
+  "date": "2026-07-28",
+  "category": "Miscellaneous",
+  "description": "Tea, stationery",
+  "amount": 1250,
+  "method": "UPI",
+  "demo": true
+ }
+]

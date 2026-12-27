@@ -1,0 +1,441 @@
+[
+ {
+  "id": "ord-1",
+  "no": "ORD-0001",
+  "date": "2026-12-26T10:20",
+  "customerId": "cus-2",
+  "items": [
+   {
+    "productId": "prd-7",
+    "name": "Apple iPhone 15 128GB",
+    "hsn": "8517",
+    "qty": 1,
+    "price": 64900,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 58500,
+    "serials": []
+   }
+  ],
+  "total": 64900,
+  "status": "Pending",
+  "address": "B-402, Hiranandani Estate, Thane, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-26T10:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-2",
+  "no": "ORD-0002",
+  "date": "2026-12-25T11:20",
+  "customerId": "cus-3",
+  "items": [
+   {
+    "productId": "prd-21",
+    "name": "Logitech M235 Wireless Mouse",
+    "hsn": "8518",
+    "qty": 5,
+    "price": 749,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 520,
+    "serials": []
+   },
+   {
+    "productId": "prd-22",
+    "name": "Dell KM3322W Keyboard Combo",
+    "hsn": "8518",
+    "qty": 2,
+    "price": 1599,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 1150,
+    "serials": []
+   }
+  ],
+  "total": 6943,
+  "status": "Pending",
+  "address": "12, Linking Road, Bandra West, Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-25T10:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-3",
+  "no": "ORD-0003",
+  "date": "2026-12-24T12:20",
+  "customerId": "cus-5",
+  "items": [
+   {
+    "productId": "prd-4",
+    "name": "Lenovo ThinkPad T480",
+    "hsn": "8471",
+    "qty": 2,
+    "price": 23999,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 16500,
+    "serials": []
+   }
+  ],
+  "total": 47998,
+  "status": "Confirmed",
+  "address": "Kothrud, Pune, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-24T10:00"
+   },
+   {
+    "status": "Confirmed",
+    "date": "2026-12-25T14:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-4",
+  "no": "ORD-0004",
+  "date": "2026-12-23T13:20",
+  "customerId": "cus-4",
+  "items": [
+   {
+    "productId": "prd-17",
+    "name": "HP ProDesk 400 G6 SFF",
+    "hsn": "8471",
+    "qty": 2,
+    "price": 19999,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 14500,
+    "serials": []
+   }
+  ],
+  "total": 39998,
+  "status": "Processing",
+  "address": "5th Floor, Mindspace, Malad, Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-23T10:00"
+   },
+   {
+    "status": "Processing",
+    "date": "2026-12-24T14:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-5",
+  "no": "ORD-0005",
+  "date": "2026-12-22T14:20",
+  "customerId": "cus-7",
+  "items": [
+   {
+    "productId": "prd-31",
+    "name": "LG 24\" IPS Monitor",
+    "hsn": "8528",
+    "qty": 3,
+    "price": 9499,
+    "discount": 0,
+    "gstRate": 28,
+    "cost": 7200,
+    "serials": []
+   }
+  ],
+  "total": 28497,
+  "status": "Processing",
+  "address": "Powai, Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-22T10:00"
+   },
+   {
+    "status": "Processing",
+    "date": "2026-12-23T14:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-6",
+  "no": "ORD-0006",
+  "date": "2026-12-23T15:20",
+  "customerId": "cus-10",
+  "items": [
+   {
+    "productId": "prd-27",
+    "name": "Crucial 8GB DDR4 3200 RAM",
+    "hsn": "8473",
+    "qty": 4,
+    "price": 1899,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 1350,
+    "serials": []
+   }
+  ],
+  "total": 7596,
+  "status": "Ready for Dispatch",
+  "address": "Gurugram Sector 44, Haryana",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-23T10:00"
+   },
+   {
+    "status": "Ready for Dispatch",
+    "date": "2026-12-24T14:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-7",
+  "no": "ORD-0007",
+  "date": "2026-12-24T16:20",
+  "customerId": "cus-8",
+  "items": [
+   {
+    "productId": "prd-32",
+    "name": "HP Laser 1008w Printer",
+    "hsn": "8528",
+    "qty": 1,
+    "price": 15499,
+    "discount": 0,
+    "gstRate": 28,
+    "cost": 12800,
+    "serials": []
+   }
+  ],
+  "total": 15499,
+  "status": "Ready for Dispatch",
+  "address": "Indiranagar, Bengaluru, Karnataka",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-24T10:00"
+   },
+   {
+    "status": "Ready for Dispatch",
+    "date": "2026-12-25T14:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "ord-8",
+  "no": "ORD-0008",
+  "date": "2026-12-21T10:20",
+  "customerId": "cus-6",
+  "items": [
+   {
+    "productId": "prd-28",
+    "name": "Kingston NV2 500GB NVMe SSD",
+    "hsn": "8473",
+    "qty": 2,
+    "price": 3499,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 2700,
+    "serials": []
+   }
+  ],
+  "total": 6998,
+  "status": "Dispatched",
+  "address": "Satellite Road, Ahmedabad, Gujarat",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-21T10:00"
+   },
+   {
+    "status": "Dispatched",
+    "date": "2026-12-22T14:00"
+   }
+  ],
+  "demo": true,
+  "saleId": "sal-46",
+  "dispatch": {
+   "courier": "Blue Dart",
+   "tracking": "TRK73926391",
+   "date": "2026-12-22",
+   "expected": "2026-12-25",
+   "address": "Satellite Road, Ahmedabad, Gujarat",
+   "status": "In Transit",
+   "deliveredOn": ""
+  }
+ },
+ {
+  "id": "ord-9",
+  "no": "ORD-0009",
+  "date": "2026-12-20T11:20",
+  "customerId": "cus-9",
+  "items": [
+   {
+    "productId": "prd-23",
+    "name": "boAt Rockerz 450 Headphones",
+    "hsn": "8518",
+    "qty": 3,
+    "price": 1499,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 980,
+    "serials": []
+   }
+  ],
+  "total": 4497,
+  "status": "Dispatched",
+  "address": "Kurla West, Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-20T10:00"
+   },
+   {
+    "status": "Dispatched",
+    "date": "2026-12-21T14:00"
+   }
+  ],
+  "demo": true,
+  "saleId": "sal-47",
+  "dispatch": {
+   "courier": "Delhivery",
+   "tracking": "TRK73927304",
+   "date": "2026-12-21",
+   "expected": "2026-12-24",
+   "address": "Kurla West, Mumbai, Maharashtra",
+   "status": "In Transit",
+   "deliveredOn": ""
+  }
+ },
+ {
+  "id": "ord-10",
+  "no": "ORD-0010",
+  "date": "2026-12-14T12:20",
+  "customerId": "cus-11",
+  "items": [
+   {
+    "productId": "prd-22",
+    "name": "Dell KM3322W Keyboard Combo",
+    "hsn": "8518",
+    "qty": 4,
+    "price": 1599,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 1150,
+    "serials": []
+   }
+  ],
+  "total": 6396,
+  "status": "Delivered",
+  "address": "Vashi, Navi Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-14T10:00"
+   },
+   {
+    "status": "Delivered",
+    "date": "2026-12-15T14:00"
+   }
+  ],
+  "demo": true,
+  "saleId": "sal-48",
+  "dispatch": {
+   "courier": "Blue Dart",
+   "tracking": "TRK73928217",
+   "date": "2026-12-15",
+   "expected": "2026-12-18",
+   "address": "Vashi, Navi Mumbai, Maharashtra",
+   "status": "Delivered",
+   "deliveredOn": "2026-12-17"
+  }
+ },
+ {
+  "id": "ord-11",
+  "no": "ORD-0011",
+  "date": "2026-12-06T13:20",
+  "customerId": "cus-4",
+  "items": [
+   {
+    "productId": "prd-26",
+    "name": "SanDisk Ultra 128GB Pendrive",
+    "hsn": "8518",
+    "qty": 10,
+    "price": 899,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 620,
+    "serials": []
+   }
+  ],
+  "total": 8990,
+  "status": "Delivered",
+  "address": "5th Floor, Mindspace, Malad, Mumbai, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-06T10:00"
+   },
+   {
+    "status": "Delivered",
+    "date": "2026-12-07T14:00"
+   }
+  ],
+  "demo": true,
+  "saleId": "sal-49",
+  "dispatch": {
+   "courier": "Blue Dart",
+   "tracking": "TRK73929130",
+   "date": "2026-12-07",
+   "expected": "2026-12-10",
+   "address": "5th Floor, Mindspace, Malad, Mumbai, Maharashtra",
+   "status": "Delivered",
+   "deliveredOn": "2026-12-09"
+  }
+ },
+ {
+  "id": "ord-12",
+  "no": "ORD-0012",
+  "date": "2026-12-11T14:20",
+  "customerId": "cus-5",
+  "items": [
+   {
+    "productId": "prd-12",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "hsn": "8517",
+    "qty": 1,
+    "price": 23999,
+    "discount": 0,
+    "gstRate": 18,
+    "cost": 19500,
+    "serials": []
+   }
+  ],
+  "total": 23999,
+  "status": "Cancelled",
+  "address": "Kothrud, Pune, Maharashtra",
+  "history": [
+   {
+    "status": "Pending",
+    "date": "2026-12-11T10:00"
+   },
+   {
+    "status": "Cancelled",
+    "date": "2026-12-12T14:00"
+   }
+  ],
+  "demo": true
+ }
+]

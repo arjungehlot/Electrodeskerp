@@ -1,0 +1,238 @@
+[
+ {
+  "id": "rep-1",
+  "no": "JOB-0001",
+  "date": "2026-12-22T11:00",
+  "customerId": "cus-2",
+  "deviceType": "Mobile Phone",
+  "brand": "Apple",
+  "model": "iPhone 11",
+  "serial": "354915800035165",
+  "problem": "Cracked display, touch not working",
+  "condition": "Used, minor wear",
+  "accessories": "None",
+  "technician": "Sameer",
+  "estimate": 5500,
+  "finalCost": 0,
+  "status": "In Repair",
+  "expected": "2026-12-27",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-22T11:00"
+   },
+   {
+    "status": "In Repair",
+    "date": "2026-12-23T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-2",
+  "no": "JOB-0002",
+  "date": "2026-12-24T11:00",
+  "customerId": "cus-5",
+  "deviceType": "Laptop",
+  "brand": "HP",
+  "model": "Pavilion 15",
+  "serial": "HP066FJSX",
+  "problem": "Not powering on",
+  "condition": "Used, minor wear",
+  "accessories": "Charger",
+  "technician": "Ravi",
+  "estimate": 3500,
+  "finalCost": 0,
+  "status": "Diagnosing",
+  "expected": "2026-12-29",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-24T11:00"
+   },
+   {
+    "status": "Diagnosing",
+    "date": "2026-12-25T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-3",
+  "no": "JOB-0003",
+  "date": "2026-12-18T11:00",
+  "customerId": "cus-9",
+  "deviceType": "Laptop",
+  "brand": "Dell",
+  "model": "Latitude 5400",
+  "serial": "DE067WBLX",
+  "problem": "Keyboard replacement",
+  "condition": "Used, minor wear",
+  "accessories": "None",
+  "technician": "Ravi",
+  "estimate": 2800,
+  "finalCost": 0,
+  "status": "Waiting for Parts",
+  "expected": "2026-12-23",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-18T11:00"
+   },
+   {
+    "status": "Waiting for Parts",
+    "date": "2026-12-19T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-4",
+  "no": "JOB-0004",
+  "date": "2026-12-20T11:00",
+  "customerId": "cus-3",
+  "deviceType": "Mobile Phone",
+  "brand": "Samsung",
+  "model": "Galaxy M31",
+  "serial": "354915800035538",
+  "problem": "Battery draining fast",
+  "condition": "Used, minor wear",
+  "accessories": "Charger",
+  "technician": "Sameer",
+  "estimate": 1800,
+  "finalCost": 1650,
+  "status": "Ready for Delivery",
+  "expected": "2026-12-25",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-20T11:00"
+   },
+   {
+    "status": "Ready for Delivery",
+    "date": "2026-12-21T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-5",
+  "no": "JOB-0005",
+  "date": "2026-12-01T11:00",
+  "customerId": "cus-7",
+  "deviceType": "Desktop",
+  "brand": "Lenovo",
+  "model": "ThinkCentre",
+  "serial": "LE068TYUX",
+  "problem": "SSD upgrade + OS install",
+  "condition": "Used, minor wear",
+  "accessories": "None",
+  "technician": "Deepak",
+  "estimate": 4200,
+  "finalCost": 4200,
+  "status": "Delivered",
+  "expected": "2026-12-06",
+  "completedAt": "2026-12-04",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-01T11:00"
+   },
+   {
+    "status": "Delivered",
+    "date": "2026-12-02T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-6",
+  "no": "JOB-0006",
+  "date": "2026-11-11T11:00",
+  "customerId": "cus-11",
+  "deviceType": "Mobile Phone",
+  "brand": "OnePlus",
+  "model": "Nord 2",
+  "serial": "354915800035900",
+  "problem": "Charging port fault",
+  "condition": "Used, minor wear",
+  "accessories": "Charger",
+  "technician": "Sameer",
+  "estimate": 900,
+  "finalCost": 900,
+  "status": "Delivered",
+  "expected": "2026-11-16",
+  "completedAt": "2026-11-14",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-11-11T11:00"
+   },
+   {
+    "status": "Delivered",
+    "date": "2026-11-12T15:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-7",
+  "no": "JOB-0007",
+  "date": "2026-12-26T11:00",
+  "customerId": "cus-12",
+  "deviceType": "Tablet",
+  "brand": "Apple",
+  "model": "iPad 9",
+  "serial": "AP069NCJX",
+  "problem": "Screen flickering",
+  "condition": "Used, minor wear",
+  "accessories": "None",
+  "technician": "Deepak",
+  "estimate": 4000,
+  "finalCost": 0,
+  "status": "Received",
+  "expected": "2026-12-31",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-26T11:00"
+   }
+  ],
+  "demo": true
+ },
+ {
+  "id": "rep-8",
+  "no": "JOB-0008",
+  "date": "2026-12-21T11:00",
+  "customerId": "cus-8",
+  "deviceType": "Laptop",
+  "brand": "ASUS",
+  "model": "VivoBook",
+  "serial": "AS070EK8X",
+  "problem": "Fan noise and overheating",
+  "condition": "Used, minor wear",
+  "accessories": "Charger",
+  "technician": "Ravi",
+  "estimate": 1500,
+  "finalCost": 1400,
+  "status": "Quality Check",
+  "expected": "2026-12-26",
+  "completedAt": "",
+  "history": [
+   {
+    "status": "Received",
+    "date": "2026-12-21T11:00"
+   },
+   {
+    "status": "Quality Check",
+    "date": "2026-12-22T15:00"
+   }
+  ],
+  "demo": true
+ }
+]
